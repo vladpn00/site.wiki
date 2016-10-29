@@ -1,2 +1,6 @@
 **Бд меняем на свой в файле **
-++++common/config/main.php++++
++common/config/main.php+
+
+----
+ьььь
+----
